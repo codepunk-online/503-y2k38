@@ -1,0 +1,12 @@
+[package]
+name = "y2k38"
+version = "0.1.0"
+description = "The Year 2038 bug, found by property tests three ways"
+license = "Apache-2.0"
+edition = "2024"
+
+[dependencies]
+jiff = "1.1"
+
+[dev-dependencies]
+proptastic = { version = "1.3.0", features = ["jiff"] }
